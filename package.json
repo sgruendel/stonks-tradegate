@@ -27,9 +27,9 @@
     },
     "dependencies": {
         "moment": "^2.31.0",
-        "mongoose": "^9.13.2",
+        "mongoose": "^9.13.4",
         "node-fetch": "^3.3.2",
-        "p-map": "^7.1.1",
+        "p-map": "^7.1.2",
         "trading-signals": "^8.4.1",
         "winston": "^3.19.0"
     },
